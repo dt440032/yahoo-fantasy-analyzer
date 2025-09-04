@@ -1,0 +1,181 @@
+player_id,name,pos_primary,team_key,ros_points
+31833,Kyler Murray,QB,461.l.321738.t.1,18.9
+33393,Ja'Marr Chase,WR,461.l.321738.t.1,21.3
+40041,Jaxon Smith-Njigba,WR,461.l.321738.t.1,15.3
+32711,Jonathan Taylor,RB,461.l.321738.t.1,16.9
+33514,Chuba Hubbard,RB,461.l.321738.t.1,14.2
+40064,Sam LaPorta,TE,461.l.321738.t.1,10.5
+32685,Jerry Jeudy,WR,461.l.321738.t.1,14.4
+30295,Aaron Jones Sr.,RB,461.l.321738.t.1,12.9
+31868,Deebo Samuel,WR,461.l.321738.t.1,12.2
+33413,Travis Etienne Jr.,RB,461.l.321738.t.1,10.8
+32704,Michael Pittman Jr.,WR,461.l.321738.t.1,12.0
+31017,Christian Kirk,WR,461.l.321738.t.1,9.5
+33392,Kyle Pitts Sr.,TE,461.l.321738.t.1,8.4
+28188,Chris Boswell,K,461.l.321738.t.1,8.3
+100008,Detroit,DEF,461.l.321738.t.1,0.0
+30123,Patrick Mahomes,QB,461.l.321738.t.2,19.3
+29399,Tyreek Hill,WR,461.l.321738.t.2,16.2
+27581,Davante Adams,WR,461.l.321738.t.2,14.6
+30972,Saquon Barkley,RB,461.l.321738.t.2,20.5
+40118,De'Von Achane,RB,461.l.321738.t.2,18.1
+31019,Dallas Goedert,TE,461.l.321738.t.2,9.1
+33991,Breece Hall,RB,461.l.321738.t.2,12.9
+30994,DJ Moore,WR,461.l.321738.t.2,13.4
+28534,Stefon Diggs,WR,461.l.321738.t.2,12.3
+33423,Javonte Williams,RB,461.l.321738.t.2,10.0
+30197,Chris Godwin Jr.,WR,461.l.321738.t.2,0.0
+31005,Nick Chubb,RB,461.l.321738.t.2,8.4
+9265,Matthew Stafford,QB,461.l.321738.t.2,15.4
+29754,Wil Lutz,K,461.l.321738.t.2,7.8
+100002,Buffalo,DEF,461.l.321738.t.2,0.0
+40881,Drake Maye,QB,461.l.321738.t.3,17.1
+32687,CeeDee Lamb,WR,461.l.321738.t.3,18.0
+27535,Mike Evans,WR,461.l.321738.t.3,16.8
+41791,Ashton Jeanty,RB,461.l.321738.t.3,15.3
+33996,Kenneth Walker III,RB,461.l.321738.t.3,14.1
+41799,Tyler Warren,TE,461.l.321738.t.3,9.5
+41793,Tetairoa McMillan,WR,461.l.321738.t.3,13.6
+32705,D'Andre Swift,RB,461.l.321738.t.3,12.0
+41808,Matthew Golden,WR,461.l.321738.t.3,10.6
+34112,Jerome Ford,RB,461.l.321738.t.3,12.7
+40911,Keon Coleman,WR,461.l.321738.t.3,10.2
+40958,Trey Benson,RB,461.l.321738.t.3,6.5
+32843,Darnell Mooney,WR,461.l.321738.t.3,9.6
+32858,Tyler Bass,K,461.l.321738.t.3,8.1
+100022,Arizona,DEF,461.l.321738.t.3,0.0
+40875,Bo Nix,QB,461.l.321738.t.4,19.1
+33477,Nico Collins,WR,461.l.321738.t.4,17.1
+31908,Terry McLaurin,WR,461.l.321738.t.4,15.1
+40196,Chase Brown,RB,461.l.321738.t.4,16.5
+41823,TreVeyon Henderson,RB,461.l.321738.t.4,13.6
+30136,Evan Engram,TE,461.l.321738.t.4,9.4
+41804,Emeka Egbuka,WR,461.l.321738.t.4,13.3
+34447,Jaylen Warren,RB,461.l.321738.t.4,12.8
+26699,Keenan Allen,WR,461.l.321738.t.4,8.6
+41795,Colston Loveland,TE,461.l.321738.t.4,7.1
+40126,Josh Downs,WR,461.l.321738.t.4,10.8
+34054,Brian Robinson Jr.,RB,461.l.321738.t.4,4.0
+29235,Jared Goff,QB,461.l.321738.t.4,16.1
+41062,Cam Little,K,461.l.321738.t.4,8.2
+100026,Seattle,DEF,461.l.321738.t.4,0.0
+30977,Josh Allen,QB,461.l.321738.t.5,21.7
+40877,Xavier Worthy,WR,461.l.321738.t.5,15.1
+40893,Marvin Harrison Jr.,WR,461.l.321738.t.5,13.5
+40059,Jahmyr Gibbs,RB,461.l.321738.t.5,18.0
+34207,Isiah Pacheco,RB,461.l.321738.t.5,11.8
+31840,T.J. Hockenson,TE,461.l.321738.t.5,10.8
+32231,Jakobi Meyers,WR,461.l.321738.t.5,12.1
+41935,Jaydon Blue,RB,461.l.321738.t.5,6.2
+40048,Dalton Kincaid,TE,461.l.321738.t.5,8.2
+40030,C.J. Stroud,QB,461.l.321738.t.5,16.0
+41907,Dylan Sampson,RB,461.l.321738.t.5,8.5
+41819,Jayden Higgins,WR,461.l.321738.t.5,6.6
+40819,Brandon Aubrey,K,461.l.321738.t.5,7.6
+33537,Evan McPherson,K,461.l.321738.t.5,7.3
+100023,Pittsburgh,DEF,461.l.321738.t.5,0.0
+32671,Joe Burrow,QB,461.l.321738.t.6,20.8
+40883,Brian Thomas Jr.,WR,461.l.321738.t.6,17.7
+31896,DK Metcalf,WR,461.l.321738.t.6,14.0
+29279,Derrick Henry,RB,461.l.321738.t.6,16.4
+41048,Tyrone Tracy Jr.,RB,461.l.321738.t.6,12.1
+26686,Travis Kelce,TE,461.l.321738.t.6,12.6
+99001,Travis Hunter,WR,461.l.321738.t.6,11.8
+40102,Tucker Kraft,TE,461.l.321738.t.6,9.0
+29369,Dak Prescott,QB,461.l.321738.t.6,16.6
+30182,Cooper Kupp,WR,461.l.321738.t.6,12.4
+34107,Tyler Allgeier,RB,461.l.321738.t.6,4.8
+32417,Chase McLaughlin,K,461.l.321738.t.6,9.1
+31977,Matt Gay,K,461.l.321738.t.6,8.5
+100016,Minnesota,DEF,461.l.321738.t.6,0.0
+100009,Green Bay,DEF,461.l.321738.t.6,0.0
+31002,Lamar Jackson,QB,461.l.321738.t.7,22.5
+40908,Ladd McConkey,WR,461.l.321738.t.7,15.6
+33398,DeVonta Smith,WR,461.l.321738.t.7,13.6
+40055,Bijan Robinson,RB,461.l.321738.t.7,19.2
+30180,Alvin Kamara,RB,461.l.321738.t.7,15.8
+31056,Mark Andrews,TE,461.l.321738.t.7,11.2
+30996,Calvin Ridley,WR,461.l.321738.t.7,12.3
+32725,J.K. Dobbins,RB,461.l.321738.t.7,10.3
+32887,Jauan Jennings,WR,461.l.321738.t.7,11.0
+40063,Jayden Reed,WR,461.l.321738.t.7,9.0
+34047,Rachaad White,RB,461.l.321738.t.7,8.4
+41930,Shedeur Sanders,QB,461.l.321738.t.7,0.0
+40078,Brenton Strange,TE,461.l.321738.t.7,8.1
+40835,Jake Bates,K,461.l.321738.t.7,7.7
+100033,Baltimore,DEF,461.l.321738.t.7,0.0
+34218,Brock Purdy,QB,461.l.321738.t.8,17.1
+31883,A.J. Brown,WR,461.l.321738.t.8,16.2
+33394,Jaylen Waddle,WR,461.l.321738.t.8,13.2
+30121,Christian McCaffrey,RB,461.l.321738.t.8,19.1
+34019,James Cook,RB,461.l.321738.t.8,13.7
+30259,George Kittle,TE,461.l.321738.t.8,13.8
+40892,Ricky Pearsall,WR,461.l.321738.t.8,12.7
+32695,Brandon Aiyuk,WR,461.l.321738.t.8,0.0
+41900,Bhayshul Tuten,RB,461.l.321738.t.8,5.6
+41786,Cam Ward,QB,461.l.321738.t.8,14.2
+41922,Cam Skattebo,RB,461.l.321738.t.8,6.1
+30161,Joe Mixon,RB,461.l.321738.t.8,0.0
+30426,Younghoe Koo,K,461.l.321738.t.8,7.1
+100025,San Francisco,DEF,461.l.321738.t.8,0.0
+100012,Kansas City,DEF,461.l.321738.t.8,0.0
+32723,Jalen Hurts,QB,461.l.321738.t.9,23.2
+33500,Amon-Ra St. Brown,WR,461.l.321738.t.9,17.3
+34007,George Pickens,WR,461.l.321738.t.9,12.4
+41807,Omarion Hampton,RB,461.l.321738.t.9,13.3
+34320,Jordan Mason,RB,461.l.321738.t.9,8.0
+34010,Trey McBride,TE,461.l.321738.t.9,14.8
+40039,Zay Flowers,WR,461.l.321738.t.9,14.2
+40981,Braelon Allen,RB,461.l.321738.t.9,5.5
+34659,Rashid Shaheed,WR,461.l.321738.t.9,10.5
+34099,Chig Okonkwo,TE,461.l.321738.t.9,7.8
+29269,Hunter Henry,TE,461.l.321738.t.9,8.2
+40980,Ray Davis,RB,461.l.321738.t.9,5.0
+40093,Cedric Tillman,WR,461.l.321738.t.9,9.8
+34344,Cameron Dicker,K,461.l.321738.t.9,7.7
+100007,Denver,DEF,461.l.321738.t.9,0.0
+30971,Baker Mayfield,QB,461.l.321738.t.10,19.5
+32692,Justin Jefferson,WR,461.l.321738.t.10,19.4
+31010,Courtland Sutton,WR,461.l.321738.t.10,14.3
+31856,Josh Jacobs,RB,461.l.321738.t.10,16.1
+34120,Kyren Williams,RB,461.l.321738.t.10,15.5
+30142,David Njoku,TE,461.l.321738.t.10,12.8
+33967,Jameson Williams,WR,461.l.321738.t.10,12.1
+42010,Jacory Croskey-Merritt,RB,461.l.321738.t.10,9.7
+40042,Jordan Addison,WR,461.l.321738.t.10,0.0
+40095,Tank Bigsby,RB,461.l.321738.t.10,8.1
+33399,Justin Fields,QB,461.l.321738.t.10,16.5
+30213,Jonnu Smith,TE,461.l.321738.t.10,6.9
+40900,Caleb Williams,QB,461.l.321738.t.10,16.0
+29792,Ka'imi Fairbairn,K,461.l.321738.t.10,7.0
+100021,Philadelphia,DEF,461.l.321738.t.10,0.0
+32696,Jordan Love,QB,461.l.321738.t.11,16.7
+33963,Drake London,WR,461.l.321738.t.11,15.9
+33965,Garrett Wilson,WR,461.l.321738.t.11,13.3
+40993,Bucky Irving,RB,461.l.321738.t.11,16.6
+41845,RJ Harvey,RB,461.l.321738.t.11,10.9
+40878,Brock Bowers,TE,461.l.321738.t.11,15.6
+31905,David Montgomery,RB,461.l.321738.t.11,10.8
+40901,Rome Odunze,WR,461.l.321738.t.11,11.2
+41881,Kaleb Johnson,RB,461.l.321738.t.11,7.1
+34104,Khalil Shakir,WR,461.l.321738.t.11,11.0
+30423,Austin Ekeler,RB,461.l.321738.t.11,10.7
+33415,Rashod Bateman,WR,461.l.321738.t.11,9.7
+26658,Zach Ertz,TE,461.l.321738.t.11,9.0
+41093,Will Reichard,K,461.l.321738.t.11,8.2
+100014,Los Angeles,DEF,461.l.321738.t.11,0.0
+40896,Jayden Daniels,QB,461.l.321738.t.12,21.9
+40899,Malik Nabers,WR,461.l.321738.t.12,18.1
+40168,Puka Nacua,WR,461.l.321738.t.12,17.1
+30218,James Conner,RB,461.l.321738.t.12,14.6
+31960,Tony Pollard,RB,461.l.321738.t.12,13.5
+34085,Jake Ferguson,TE,461.l.321738.t.12,8.9
+32703,Tee Higgins,WR,461.l.321738.t.12,15.4
+33966,Chris Olave,WR,461.l.321738.t.12,12.1
+40075,Zach Charbonnet,RB,461.l.321738.t.12,9.6
+40084,Rashee Rice,WR,461.l.321738.t.12,0.0
+32676,Justin Herbert,QB,461.l.321738.t.12,16.4
+41821,Quinshon Judkins,RB,461.l.321738.t.12,2.5
+40890,Xavier Legette,WR,461.l.321738.t.12,9.5
+30346,Harrison Butker,K,461.l.321738.t.12,8.2
+100034,Houston,DEF,461.l.321738.t.12,0.0

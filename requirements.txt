@@ -1,0 +1,9 @@
+streamlit==1.37.1
+pandas==2.2.2
+numpy>=1.26
+rapidfuzz>=3.9
+lxml>=5
+html5lib>=1.1
+# (Only needed locally for generating CSVs; safe to keep)
+yahoo-fantasy-api>=2.6.1
+yahoo-oauth>=2.0
